@@ -1,0 +1,1 @@
+These are notes about the integration of this plugin in the linux Debian distribution.
