@@ -13,4 +13,4 @@ Update process:
 
 Links:
 * [Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/)
-* [Debian Med Group Policy](http://debian-med.alioth.debian.org/docs/policy.html)
+* [Med Group Policy](http://debian-med.alioth.debian.org/docs/policy.html)
