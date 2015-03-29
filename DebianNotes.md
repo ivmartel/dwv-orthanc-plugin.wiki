@@ -11,6 +11,15 @@ Update process:
     git push --all
     git push --tags
 
+Install `pbuilder`: follow https://wiki.ubuntu.com/PbuilderHowto#The_First_Steps
+Command options can be stored in a .pbuilderrc
+
+    MIRRORSITE="http://ftp.es.debian.org/debian/"
+    DISTRIBUTION="sid"
+    COMPONENTS="main"
+    DEBOOTSTRAPOPTS=("--keyring=/usr/share/keyrings/debian-archive-keyring.gpg")
+
+
 Links:
 * [Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/)
 * [Med Group Policy](http://debian-med.alioth.debian.org/docs/policy.html)
