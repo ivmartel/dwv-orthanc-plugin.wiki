@@ -11,13 +11,15 @@ Update process:
     git push --all
     git push --tags
 
-Install `pbuilder`: follow https://wiki.ubuntu.com/PbuilderHowto#The_First_Steps
-Command options can be stored in a .pbuilderrc
+Install `pbuilder`: follow [PbuilderHowto#The_First_Steps](https://wiki.ubuntu.com/PbuilderHowto#The_First_Steps)
 
-    MIRRORSITE="http://ftp.es.debian.org/debian/"
+Command options can be stored in a [.pbuilderrc](http://manpages.ubuntu.com/manpages/hardy/man5/pbuilderrc.5.html)
+
+    MIRRORSITE="http://ftp.jp.debian.org/debian/"
     DISTRIBUTION="sid"
     COMPONENTS="main"
     DEBOOTSTRAPOPTS=("--keyring=/usr/share/keyrings/debian-archive-keyring.gpg")
+    PBUILDERSATISFYDEPENDSCMD=/usr/lib/pbuilder/pbuilder-satisfydepends-experimental
 
 
 Links:
