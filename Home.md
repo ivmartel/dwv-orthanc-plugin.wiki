@@ -24,6 +24,8 @@ Just add the path to the `DwvOrthancPlugin` shared library in the *"Plugins"* se
 
 Launch Orthanc with the configuration file as input (for example `Orthanc ./Configuration.json`) and browse to the Orthanc explorer (default at [http://localhost:8042/app/explorer.html#](http://localhost:8042/app/explorer.html#)). At instance and series level, a preview button allows to launch dwv.
 
+The current configuration needs to have the pop-up blockers disabled for the Orthanc pages. This can be changed in the `replace.js` file at [L36](https://github.com/ivmartel/dwv-orthanc-plugin/blob/master/Explorer/replace.js#L36) and [L90](https://github.com/ivmartel/dwv-orthanc-plugin/blob/master/Explorer/replace.js#L90) but will open in the same window...
+
 Notes
 -----
 * [[DebianNotes]]
