@@ -15,7 +15,8 @@ Build instructions
  * Run `Configure` in CMake,
  * Set the path to the Orthanc sources in the CMake `ORTHANC_DIR` variable,
  * Run `Generate` in CMake,
- * Compile with your favourite compiler.
+ * Compile with your favourite compiler:
+  * the official Orthanc Windows build is 32bits
 
 Orthanc configuration
 ---------------------
