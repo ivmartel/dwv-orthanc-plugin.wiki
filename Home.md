@@ -8,7 +8,8 @@ Build requirements
  
 Build instructions
 ------------------
- * Checkout the Orthanc source code on [sourceforge](https://sourceforge.net/projects/orthancserver/files) for version 0.8.6,
+ * For plugin versions pre 0.3.1: 
+  * checkout the Orthanc source code on [sourceforge](https://sourceforge.net/projects/orthancserver/files) for version 0.8.6,
  * Checkout the dwv-orthanc-plugin source code (git clone or [download zip](https://github.com/ivmartel/dwv-orthanc-plugin/archive/master.zip)),
  * Point CMake to the `dwv-orthanc-plugin` folder and choose a build folder,
  * Run `Configure` in CMake,
