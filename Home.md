@@ -20,7 +20,7 @@ Build instructions
 
 Orthanc configuration
 ---------------------
-Just add the path to the `DwvOrthancPlugin` shared library in the *"Plugins"* section of an Orthanc [configuration file](https://code.google.com/p/orthanc/wiki/OrthancConfiguration). 
+Just add the path to the `DwvOrthancPlugin` shared library in the *"Plugins"* section of an Orthanc [configuration file](https://orthanc.chu.ulg.ac.be/book/users/configuration.html). 
 
 Launch Orthanc with the configuration file as input (for example `Orthanc ./Configuration.json`) and browse to the Orthanc explorer (default at [http://localhost:8042/app/explorer.html#](http://localhost:8042/app/explorer.html#)). At instance and series level, a preview button allows to launch dwv.
 
