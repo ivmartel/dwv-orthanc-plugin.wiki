@@ -1,31 +1,18 @@
-#Welcome to the dwv-orthanc-plugin wiki! 
+## Welcome to the dwv-orthanc-plugin wiki! 
 
-Build requirements
-------------------
- * python ([2.7.8](https://www.python.org/download/releases/2.7.8/)),
- * CMake ([2.8.12](http://www.cmake.org/download/) or higher),
- * a C++ compiler.
- 
-Build instructions
-------------------
- * For plugin versions pre 0.3.1: 
-  * checkout the Orthanc source code on [sourceforge](https://sourceforge.net/projects/orthancserver/files) for version 0.8.6,
- * Checkout the dwv-orthanc-plugin source code (git clone or [download zip](https://github.com/ivmartel/dwv-orthanc-plugin/archive/master.zip)),
- * Point CMake to the `dwv-orthanc-plugin` folder and choose a build folder,
- * Run `Configure` in CMake,
- * Set the path to the Orthanc sources in the CMake `ORTHANC_DIR` variable,
- * Run `Generate` in CMake,
- * Compile with your favourite compiler:
-  * the official Orthanc Windows build is 32bits
+This page is a rough list of notes taken during the creation of this plugin...
 
-Orthanc configuration
----------------------
-Just add the path to the `DwvOrthancPlugin` shared library in the *"Plugins"* section of an Orthanc [configuration file](https://orthanc.chu.ulg.ac.be/book/users/configuration.html). 
+***
 
-Launch Orthanc with the configuration file as input (for example `Orthanc ./Configuration.json`) and browse to the Orthanc explorer (default at [http://localhost:8042/app/explorer.html#](http://localhost:8042/app/explorer.html#)). At instance and series level, a preview button allows to launch dwv.
+Orthanc tested version: 0.9.0. See this google group [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI) and the DWV issue [#110](https://github.com/ivmartel/dwv/issues/110). The official Orthanc Windows build is 32bits.
 
-The current configuration needs to have the pop-up blockers disabled for the Orthanc pages. This can be changed in the `replace.js` file at [L36](https://github.com/ivmartel/dwv-orthanc-plugin/blob/master/Explorer/replace.js#L36) and [L90](https://github.com/ivmartel/dwv-orthanc-plugin/blob/master/Explorer/replace.js#L90) but will open in the same window...
+***
 
-Notes
------
-* [[DebianNotes]]
+Some key urls used in the plugin:
+ * Get the list of Orthanc instances from [http://localhost:8042/instances](http://localhost:8042/instances)
+ * Get the `ID` of the instance from `http://localhost:8042/instances/{instance}`
+ * Load it in DWV with the following url: `index.html?input=http://localhost:8042/instances/{OrthancID}/file`
+
+***
+
+Other Notes: [[DebianNotes]]
